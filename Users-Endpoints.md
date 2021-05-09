@@ -11,7 +11,7 @@ Retrieves all users with pagination
 | Name | Description | Additional Information |
 | ---- | ----------- | ---------------------- |
 | page | The number of the page to be retrieved | [page >= 0] Defaults to 0 if none provided |
-| offset | The number of elements per page | [5 \| 10 \| 25 \| 50] Defaults to 10 if non provided |
+| offset | The number of elements per page | [5 \| 10 \| 25 \| 50] Defaults to 25 if non provided |
 | sort | The field by which users will be sorted | [id \| registration \| email \| authority \| active \| lastlogin] Defaults to id if none provided |
 | order | The order in which sorted users will be arranged | [asc \| desc] Defaults to asc if none provided |
 
@@ -145,7 +145,7 @@ Retrieves all users registered after a specified time with pagination
 | Name | Description | Additional Information |
 | ---- | ----------- | ---------------------- |
 | page | The number of the page to be retrieved | [page >= 0] Defaults to 0 if none provided |
-| offset | The number of elements per page | [5 \| 10 \| 25 \| 50] Defaults to 10 if non provided |
+| offset | The number of elements per page | [5 \| 10 \| 25 \| 50] Defaults to 25 if non provided |
 | sort | The field by which users will be sorted | [id \| registration \| email \| authority \| active \| lastlogin] Defaults to id if none provided |
 | order | The order in which sorted users will be arranged | [asc \| desc] Defaults to asc if none provided |
 
@@ -217,7 +217,7 @@ Retrieves all users with name or email like the search string
 | Name | Description | Additional Information |
 | ---- | ----------- | ---------------------- |
 | page | The number of the page to be retrieved | [page >= 0] Defaults to 0 if none provided |
-| offset | The number of elements per page | [5 \| 10 \| 25 \| 50] Defaults to 10 if non provided |
+| offset | The number of elements per page | [5 \| 10 \| 25 \| 50] Defaults to 25 if non provided |
 | sort | The field by which users will be sorted | [id \| registration \| email \| authority \| active \| lastlogin] Defaults to id if none provided |
 | order | The order in which sorted users will be arranged | [asc \| desc] Defaults to asc if none provided |
 
