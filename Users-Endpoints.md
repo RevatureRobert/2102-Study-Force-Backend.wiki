@@ -304,9 +304,9 @@ Bulk creates new users from a list of emails.
 #### *Example Request Body:
 ```json
 {
-    [{"email" : "email1@website.com"}, 
+    {"email" : "email1@website.com"}, 
     {"email" : "bpinkerton@dadde5.com"},
-    {"email" : "popcorn@website.com"}]
+    {"email" : "popcorn@website.com"}
 }
 ```
 ### *Example Response:*
