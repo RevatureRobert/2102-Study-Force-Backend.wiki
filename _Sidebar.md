@@ -1,2 +1,12 @@
 # Users
-* [[Get All Users|Get All Users]]
+* [[Get All|Get All Users]]
+* [[Get All By Search|Get All Users By Search]]
+* [[Get All Registered After|Get All Users Registered After]]
+* [[Get By ID|Get User By ID]]
+* [[Get By Email|Get User By Email]]
+* [[Get By Access Token|Get User By Token]]
+* [[Update Active Status|Update User's Active Status]]
+* [[Update Authority|Update User's Authority]]
+* [[Update Name|Update User's Name]]
+* [[Update Subscription Info|Update User's Subscription Info]]
+* [[Bulk Create|Bulk Create Users]]
