@@ -9,7 +9,7 @@ Bulk creates new users from a list of emails.
 ### *Example Requests:*
 * /users/bulk
 
-#### *Example Request Body:
+#### *Example Request Body:*
 ```json
 [
     {"email" : "email1@website.com"}, 
