@@ -9,7 +9,7 @@ Updates a user's authority
 ### *Example Requests:*
 * /users/authority
 
-#### *Example Request Body:
+#### *Example Request Body:*
 ```json
 {
     "userId" : 13, 
