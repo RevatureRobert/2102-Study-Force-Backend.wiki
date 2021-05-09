@@ -430,7 +430,7 @@ Updates a user's subscription information
 ```json
 {
     "userId" : 13, 
-    "subscribedFlashcards" : true
+    "subscribedFlashcards" : true,
     "subscribedStacktrace" : false
 }
 ```
