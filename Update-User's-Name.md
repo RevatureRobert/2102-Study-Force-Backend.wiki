@@ -10,7 +10,7 @@ Updates a user's name
 ### *Example Requests:*
 * /users/name
 
-#### *Example Request Body:
+#### *Example Request Body:*
 ```json
 {
     "userId" : 13, 
