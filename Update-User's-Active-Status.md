@@ -9,7 +9,7 @@ Updates a user's active status
 ### *Example Requests:*
 * /users/active
 
-#### *Example Request Body:
+#### *Example Request Body:*
 ```json
 {
     "userId" : 13, 
