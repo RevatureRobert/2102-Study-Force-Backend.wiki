@@ -10,3 +10,11 @@
 * [[Update Name|Update User's Name]]
 * [[Update Subscription Info|Update User's Subscription Info]]
 * [[Bulk Create|Bulk Create Users]]
+# Batches
+* 
+# Flashcards
+* 
+# Stacktraces
+* 
+# Notifications
+* 
