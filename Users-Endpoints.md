@@ -4,7 +4,7 @@
 
 Gets all users with pagination
 
-### *Optional URL parameters:*
+### *Optional URL parameter(s):*
 | Name | Description | Additional Information |
 | ---- | ----------- | ---------------------- |
 | page | The number of the page to be retrieved | [page >= 0] Defaults to 0 if none provided |
@@ -84,3 +84,12 @@ Gets a user with specified user id
     "subscribedFlashcard": true
 }
 ```
+
+## **[GET]** /users/email
+
+Gets a user with with specified email
+
+
+### *Example Requests:*
+* /user/email?email=jdoe@fake.com
+* /user/email?email=cool@website.gov
