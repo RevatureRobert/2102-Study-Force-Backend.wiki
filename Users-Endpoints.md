@@ -1,6 +1,4 @@
-# /users
-
-## **[GET]** /users
+# **[GET]** /users
 
 Retrieves all users with pagination
 
@@ -18,10 +16,10 @@ Retrieves all users with pagination
 | order | The order in which sorted users will be arranged | [asc \| desc] Defaults to asc if none provided |
 
 ### *Example Requests:*
-* /user
-* /user?page=2&offset=10
-* /user?page=0&sort=”registration“&order=”desc”
-* /user?page=13&offset=50&sort=”email”
+* /users
+* /users?page=2&offset=10
+* /users?page=0&sort=”registration“&order=”desc”
+* /users?page=13&offset=50&sort=”email”
 
 ### *Example Response Body:*
 ```json
@@ -67,7 +65,9 @@ Retrieves all users with pagination
 }
 ```
 
-## **[GET]** /users/{id}
+
+
+# **[GET]** /users/{id}
 
 Retrieves a user with specified user id
 
@@ -77,8 +77,8 @@ Retrieves a user with specified user id
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /user/16
-* /user/202
+* /users/16
+* /users/202
 
 ### *Example Response Body:*
 ```json
@@ -95,7 +95,9 @@ Retrieves a user with specified user id
 }
 ```
 
-## **[GET]** /users/email
+
+
+# **[GET]** /users/email
 
 Gets a user with with specified email
 
@@ -110,8 +112,8 @@ Gets a user with with specified email
 | email | The email of the user being requested | |
 
 ### *Example Requests:*
-* /user/email?email=jdoe@fake.com
-* /user/email?email=cool@website.gov
+* /users/email?email=jdoe@fake.com
+* /users/email?email=cool@website.gov
 
 ### *Example Response:*
 ```json
@@ -128,7 +130,9 @@ Gets a user with with specified email
 }
 ```
 
-## **[GET]** /users/time/{epochMilliseconds}
+
+
+# **[GET]** /users/time/{epochMilliseconds}
 
 Retrieves all users registered after a specified time with pagination
 
@@ -146,8 +150,8 @@ Retrieves all users registered after a specified time with pagination
 | order | The order in which sorted users will be arranged | [asc \| desc] Defaults to asc if none provided |
 
 ### *Example Requests:*
-* /user/time/1619996684739
-* /user/time/1599479135932
+* /users/time/1619996684739
+* /users/time/1599479135932
 
 ### *Example Response*
 ```json
@@ -193,7 +197,9 @@ Retrieves all users registered after a specified time with pagination
 }
 ```
 
-## **[GET]** /users/search
+
+
+# **[GET]** /users/search
 
 Retrieves all users with name or email like the search string
 
@@ -216,8 +222,8 @@ Retrieves all users with name or email like the search string
 | order | The order in which sorted users will be arranged | [asc \| desc] Defaults to asc if none provided |
 
 ### *Example Requests:*
-* /user/email?search="bob"&page=1&offset=25&sort=”lastlogin”
-* /user/email?search="@yahoo.com"
+* /users/search?search="bob"&page=1&offset=25&sort=”lastlogin”
+* /users/search?search="@yahoo.com"
 
 ### *Example Response*
 ```json
@@ -263,7 +269,9 @@ Retrieves all users with name or email like the search string
 }
 ```
 
-## **[GET]** /users/me
+
+
+# **[GET]** /users/me
 
 Retrieves a user based on their access token.
 
@@ -273,7 +281,7 @@ Retrieves a user based on their access token.
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /user/me
+* /users/me
 
 ### *Example Response:*
 ```json
@@ -290,7 +298,9 @@ Retrieves a user based on their access token.
 }
 ```
 
-## **[POST]** /users/bulk
+
+
+# **[POST]** /users/bulk
 
 Bulk creates new users from a list of emails.
 
@@ -299,7 +309,7 @@ Bulk creates new users from a list of emails.
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /user/bulk
+* /users/bulk
 
 #### *Example Request Body:
 ```json
@@ -314,7 +324,9 @@ Bulk creates new users from a list of emails.
 Status: Succeeded
 Message: Import Job Completed Successfully. Some users were skipped.
 
-## **[PUT]** /users/name
+
+
+# **[PUT]** /users/name
 
 Updates a user's name
 
@@ -324,7 +336,7 @@ Updates a user's name
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /user/name
+* /users/name
 
 #### *Example Request Body:
 ```json
@@ -348,7 +360,9 @@ Updates a user's name
 }
 ```
 
-## **[PUT]** /users/authority
+
+
+# **[PUT]** /users/authority
 
 Updates a user's authority
 
@@ -357,7 +371,7 @@ Updates a user's authority
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /user/authority
+* /users/authority
 
 #### *Example Request Body:
 ```json
@@ -381,7 +395,9 @@ Updates a user's authority
 }
 ```
 
-## **[PUT]** /users/active
+
+
+# **[PUT]** /users/active
 
 Updates a user's active status
 
@@ -390,7 +406,7 @@ Updates a user's active status
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /user/active
+* /users/active
 
 #### *Example Request Body:
 ```json
@@ -414,7 +430,9 @@ Updates a user's active status
 }
 ```
 
-## **[PUT]** /users/subscription
+
+
+# **[PUT]** /users/subscription
 
 Updates a user's subscription information
 
@@ -424,7 +442,7 @@ Updates a user's subscription information
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /user/subscription
+* /users/subscription
 
 #### *Example Request Body:
 ```json
