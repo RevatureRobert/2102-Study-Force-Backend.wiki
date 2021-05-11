@@ -19,3 +19,17 @@ Posts a new solutions
         "creationTime": "2017-07-23"
 }
 ```
+
+### *Example Response Body:*
+```json
+{
+    "solutionId": 11,
+    "stackTraceId": 1,
+    "userId": 1,
+    "userName": "Elmblad",
+    "body": "Something New",
+    "adminSelected": false,
+    "creationTime": "2017-07-22",
+    "totalVote": 0
+}
+```
