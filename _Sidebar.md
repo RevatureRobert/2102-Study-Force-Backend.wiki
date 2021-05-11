@@ -22,6 +22,7 @@
 * [[Delete|Delete Batch]]
 # Flashcards
 * [[Get By ID|Get Flashcard By ID]]
+* [[Get All|Get Flashcard Topic]]
 # Stacktraces
 * 
 # Technology
