@@ -23,6 +23,7 @@
 # Flashcards
 * [[Get By ID|Get Flashcard By ID]]
 * [[Get All Topics|Get Flashcard Topic]]
+* [[Get Topic By Id|Get Flashcard Topic By Id]]
 # Stacktraces
 * 
 # Technology
