@@ -7,15 +7,10 @@ Subscribes user to a flashcard
 * ADMIN
 * SUPER_ADMIN
 
-### *Example Requests:*
-* /flashcards/subscribe
-
+### *Example Request:*
 ```json
-{
 {
 		“UserId”:”3”,
 “Flashcardid” : ”3”
-}
-
 }
 ```
