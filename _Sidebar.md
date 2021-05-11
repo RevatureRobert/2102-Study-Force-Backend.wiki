@@ -16,6 +16,7 @@
 * [[Get All for User|Get All Batches for User]]
 * [[Get By ID|Get Batch By ID]]
 * [[Get By Name|Get Batch By Name]]
+* [[Create|Create Batch]]
 * [[Update|Update Batch]]
 * [[Deactivate|Deactivate Batch]]
 * [[Delete|Delete Batch]]
