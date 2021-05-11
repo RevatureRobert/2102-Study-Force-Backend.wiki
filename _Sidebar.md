@@ -25,10 +25,10 @@
 # Stacktraces
 * 
 # Technology
-* [[Delete|DELETE  stacktrace technology]]
 * [[Get All|GET  stacktrace technology]]
 * [[Create|POST  stacktrace technology]]
 * [[Update|PUT  stacktrace technology]]
+* [[Delete|DELETE  stacktrace technology]]
 # Solutions
 * [[Get By Stacktrace Id|Get All Solutions By Stacktrace ID]]
 * [[Post a Solution|Post a New Solution]]
