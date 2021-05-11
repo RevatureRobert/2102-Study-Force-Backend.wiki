@@ -12,13 +12,10 @@ Subscribes user to a flashcard
 
 ```json
 {
+{
 		“UserId”:”3”,
 “Flashcardid” : ”3”
 }
-```
 
-
-### *Example Response Body:*
-```json
-
+}
 ```
