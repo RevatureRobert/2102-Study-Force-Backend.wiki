@@ -10,7 +10,7 @@ Subscribes user to a flashcard
 ### *Example Request:*
 ```json
 {
-		“UserId”:”3”,
-“Flashcardid” : ”3”
+            "Userid": 3,
+            "Flashcardid": 4,
 }
 ```
