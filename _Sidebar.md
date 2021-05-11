@@ -42,6 +42,10 @@
 * [[Get Topic By Id|GET Flashcard Topic By Id]]
 * [[Create Topic|POST Flashcard Topic]]
 * [[Delete Topic|DELETE Flashcard Topic]]
+# Quizzes
+* [[Post a Quiz]]
+* [[Put a Quiz]]
+* [[Delete a Quiz]]
 # Stacktraces
 * 
 # Technology
