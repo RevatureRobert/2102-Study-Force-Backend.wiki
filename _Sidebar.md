@@ -25,5 +25,7 @@
 # Stacktraces
 * 
 * 
+# Solutions
+*
 # Notifications
 * 
