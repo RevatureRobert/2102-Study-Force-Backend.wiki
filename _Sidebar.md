@@ -28,6 +28,7 @@
 * [[Create a Flashcard|POST Flashcard]]
 * [[Update a Flashcard|PUT Flashcard]]
 * [[Delete a Flashcard|DELETE Flashcard]]
+* [[Subscribe to a Flashcard]]
 # Answer
 * [[Get Answers By Flashcard ID]]
 * [[Create Answer|POST Answer]]
