@@ -23,44 +23,10 @@ Retrieves all users with pagination
 
 ### *Example Response Body:*
 ```json
-{
-    "content": [
-        {
-            "userId": 1,
-            "email": "dan@gmail.com",
-            "name": "Daniel",
-            "authority": "USER",
-            "registrationTime": "2021-05-04T14:59:24.239+00:00",
-            "lastLogin": "2021-04-30T16:00:01.000+00:00",
-            "active": true,
-            "subscribedStacktrace": true,
-            "subscribedFlashcard": true
-        }
-    ],
-    "pageable": {
-        "sort": {
-            "sorted": true,
-            "unsorted": false,
-            "empty": false
-        },
-        "offset": 0,
-        "pageNumber": 0,
-        "pageSize": 25,
-        "unpaged": false,
-        "paged": true
-    },
-    "last": true,
-    "totalElements": 1,
-    "totalPages": 1,
-    "size": 25,
-    "number": 0,
-    "sort": {
-        "sorted": true,
-        "unsorted": false,
-        "empty": false
-    },
-    "numberOfElements": 1,
-    "first": true,
-    "empty": false
-}
+[
+  {
+    "id": 0,
+    "topicName": "string"
+  }
+]
 ```
