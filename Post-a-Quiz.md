@@ -1,6 +1,6 @@
 # **[POST]** /flashcards/quiz
 
-Retrieves all users with pagination
+Creates a new quiz
 
 ### *Authority Allowed*
 * USER
