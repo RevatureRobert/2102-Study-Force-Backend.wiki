@@ -34,7 +34,7 @@
 * [[Get Answers By Flashcard ID]]
 * [[Create Answer|POST Answer]]
 * [[Mark Answer As Correct|PUT Answer]]
-* [[DELETE Answer|DELETE Answer]]
+* [[Delete Answer|DELETE Answer]]
 # Topic
 * [[Get All Topics|Get Flashcard Topic]]
 * [[Get Topic By Id|GET Flashcard Topic By Id]]
