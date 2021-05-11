@@ -1,6 +1,6 @@
 # **[PUT]** /batches
 
-Creates a new batch.
+Updates an existing batch.
 
 ### *Authority Allowed*
 * ADMIN
