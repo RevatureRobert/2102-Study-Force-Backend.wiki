@@ -11,7 +11,14 @@
 * [[Update Subscription Info|Update User's Subscription Info]]
 * [[Bulk Create|Bulk Create Users]]
 # Batches
-* 
+* [[Get All|Get All Batches]]
+* [[Get All Created After|Get All Batches Created After]]
+* [[Get All for User|Get All Batches for User]]
+* [[Get By ID|Get Batch By ID]]
+* [[Get By Name|Get Batch By Name]]
+* [[Update|Update Batch]]
+* [[Deactivate|Deactivate Batch]]
+* [[Delete|Delete Batch]]
 # Flashcards
 * 
 # Stacktraces
