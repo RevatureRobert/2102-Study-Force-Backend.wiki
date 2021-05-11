@@ -21,7 +21,9 @@
 * [[Deactivate|Deactivate Batch]]
 * [[Delete|Delete Batch]]
 # Flashcards
+* [[Get All Flashcard|GET Flashcard]]
 * [[Get By ID|Get Flashcard By ID]]
+* [[Create a Flashcard|POST Flashcard]]
 * [[Get All Topics|Get Flashcard Topic]]
 * [[Get Topic By Id|Get Flashcard Topic By Id]]
 # Stacktraces
