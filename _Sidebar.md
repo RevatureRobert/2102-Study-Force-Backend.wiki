@@ -29,9 +29,8 @@
 * [[Update a Flashcard|PUT Flashcard]]
 * [[Delete a Flashcard|DELETE Flashcard]]
 * [[Get Answers By ID|Get Answers By Flashcard ID]]
-
 # Answer
-* [[Get All Answers By FlashcardID|GET Answer]]
+* [[Get Answers By ID|Get Answers By Flashcard ID]]
 * [[Create Answer|POST Answer]]
 * [[Mark Answer As Correct|PUT Answer]]
 * [[DELETE Answer|DELETE Answer]]
