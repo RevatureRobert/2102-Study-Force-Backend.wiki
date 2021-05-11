@@ -11,7 +11,7 @@ Retrieves all users with pagination
 ```json
     {
         "UserId": 1,
-        "QuizName": "Questions to practice Java"
+        "QuizName": "Questions to practice Java",
         "Flashcards": [{
                             "flashcardId": 3,
                        }{
