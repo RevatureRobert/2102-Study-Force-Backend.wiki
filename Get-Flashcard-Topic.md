@@ -12,10 +12,10 @@ Get All Topics
 
 ### *Example Response:*
 ```json
-{[
+[
   {
     "id": 0,
     "topicName": "string"
   }
-]}
+]
 ```
