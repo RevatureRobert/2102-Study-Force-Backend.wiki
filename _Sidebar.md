@@ -30,6 +30,7 @@
 * [[Delete a Flashcard|DELETE Flashcard]]
 * [[Subscribe to a Flashcard]]
 * [[Unsubscribe from a Flashcard]]
+* [[Rate a Flashcard]]
 # Answer
 * [[Get Answers By Flashcard ID]]
 * [[Create Answer|POST Answer]]
