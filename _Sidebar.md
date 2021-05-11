@@ -29,7 +29,7 @@
 * [[Update a Flashcard|PUT Flashcard]]
 * [[Delete a Flashcard|DELETE Flashcard]]
 # Answer
-* [[Get All Answers By FlashcardId|GET Answer]]
+* [[Get All Answers By FlashcardID|GET Answer]]
 * [[Create Answer|POST Answer]]
 # Topic
 * [[Get All Topics|Get Flashcard Topic]]
