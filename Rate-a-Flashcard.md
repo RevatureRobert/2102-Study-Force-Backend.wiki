@@ -7,7 +7,7 @@ Subscribes user to a flashcard
 * ADMIN
 * SUPER_ADMIN
 
-### *Example Requests:*
+### *Example Request:*
 (ratings should be from 1-3, easy medium and hard)
 ```json
 {
@@ -15,5 +15,13 @@ Subscribes user to a flashcard
             "flashcardId": 4,
             "userid": 3,
             "rating": 3
+}
+```
+### *Example Response:*
+```json
+{
+            
+            "difficultyTotal": 14,
+            "difficultyAverage": 2.45,
 }
 ```
