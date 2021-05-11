@@ -28,10 +28,10 @@
 * [[Create a Flashcard|POST Flashcard]]
 * [[Update a Flashcard|PUT Flashcard]]
 * [[Delete a Flashcard|DELETE Flashcard]]
-
+# Answer
 * [[Get All Answers By FlashcardId|GET Answer]]
 * [[Create Answer|POST Answer]]
-
+# Topic
 * [[Get All Topics|Get Flashcard Topic]]
 * [[Get Topic By Id|GET Flashcard Topic By Id]]
 * [[Create Topic|POST Flashcard Topic]]
