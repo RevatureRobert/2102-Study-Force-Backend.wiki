@@ -30,7 +30,7 @@
 * [[Delete a Flashcard|DELETE Flashcard]]
 * [[Get Answers By ID|Get Answers By Flashcard ID]]
 # Answer
-* [[Get Answers By ID|Get Answers By Flashcard ID]]
+* [[Get Answers By Flashcard ID]]
 * [[Create Answer|POST Answer]]
 * [[Mark Answer As Correct|PUT Answer]]
 * [[DELETE Answer|DELETE Answer]]
