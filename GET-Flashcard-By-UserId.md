@@ -1,6 +1,6 @@
 # **[GET]** /flashcards/by-user/{userId}
 
-Get All Topics
+Get All Flashcards By user id
 
 ### *Authority Allowed*
 * USER
