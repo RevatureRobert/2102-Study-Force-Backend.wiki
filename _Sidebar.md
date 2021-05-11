@@ -22,12 +22,20 @@
 * [[Delete|Delete Batch]]
 # Flashcards
 * [[Get All Flashcard|GET Flashcard]]
+* [[Get All Flashcard By Topic|GET Flashcard By Topic]]
+* [[Get All Flashcard By Resolved|GET Flashcard By Resolved]]
+* [[Get All Flashcard By Difficulty|GET Flashcard By Difficulty]]
+* [[Get All Flashcard By UserID|GET Flashcard By UserId]]
 * [[Get By ID|Get Flashcard By ID]]
 * [[Create a Flashcard|POST Flashcard]]
+* [[Update a Flashcard|PUT Flashcard]]
+* [[Delete a Flashcard|DELETE Flashcard]]
+
+
 * [[Get All Topics|Get Flashcard Topic]]
 * [[Get Topic By Id|GET Flashcard Topic By Id]]
 * [[Create Topic|POST Flashcard Topic]]
-* [[Delte Topic|DELETE Flashcard Topic]]
+* [[Delete Topic|DELETE Flashcard Topic]]
 # Stacktraces
 * 
 # Technology
