@@ -23,6 +23,7 @@
 # Flashcards
 * 
 # Stacktraces
+* [[Create|Create Batch]]
 * 
 # Notifications
 * 
