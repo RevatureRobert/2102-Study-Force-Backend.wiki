@@ -1,6 +1,6 @@
 # **[POST]** /flashcards/rate
 
-Subscribes user to a flashcard
+Rates a flashcard by difficulty
 
 ### *Authority Allowed*
 * USER
