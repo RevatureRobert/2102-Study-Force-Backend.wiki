@@ -1,0 +1,1 @@
+/flashcards/by-user/{userId}
