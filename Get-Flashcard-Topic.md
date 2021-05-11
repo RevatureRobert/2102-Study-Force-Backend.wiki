@@ -16,6 +16,10 @@ Get All Topics
   {
     "id": 0,
     "topicName": "string"
+  },
+{
+    "id": 1,
+    "topicName": "string2"
   }
 ]
 ```
