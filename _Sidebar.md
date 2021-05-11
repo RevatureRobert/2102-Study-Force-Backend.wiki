@@ -35,5 +35,6 @@
 * [[Post a Solution|Post a New Solution]]
 * [[Update a Solution|Update a Solution]]
 * [[Delete a Solution|Delete a Solution]]
+* [[Update Total Votes|Update Solution Total Votes]]
 # Notifications
 * 
