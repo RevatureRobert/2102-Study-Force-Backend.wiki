@@ -23,9 +23,6 @@
 # Flashcards
 * [[Get All Flashcard|GET Flashcard]]
 * [[Get All By Mode | Get All Flashcards By Mode]]
-* [[Get All Flashcard By Topic|GET Flashcard By Topic]]
-* [[Get All Flashcard By Resolved|GET Flashcard By Resolved]]
-* [[Get All Flashcard By Difficulty|GET Flashcard By Difficulty]]
 * [[Get All Flashcard By UserID|GET Flashcard By UserId]]
 * [[Get By ID|Get Flashcard By ID]]
 * [[Create a Flashcard|POST Flashcard]]
