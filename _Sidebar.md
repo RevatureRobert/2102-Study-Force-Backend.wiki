@@ -44,7 +44,7 @@
 * [[Delete Topic|DELETE Flashcard Topic]]
 # Quizzes
 * [[Post a Quiz]]
-* [[Put a Quiz]]
+* [[Update a Quiz]]
 * [[Delete a Quiz]]
 # Stacktraces
 * 
