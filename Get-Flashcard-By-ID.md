@@ -24,4 +24,7 @@ Gets a flashcard with specified id
 	"questionDifficultyTotal": "2021-05-04T14:59:24.239+00:00",
 	"questionDifficultyAverage": "2021-04-30T16:00:01.000+00:00"
 }
+}
+]
+}
 ```
