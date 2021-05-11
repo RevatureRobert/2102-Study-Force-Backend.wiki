@@ -34,6 +34,7 @@
 # Answer
 * [[Get Answers By Flashcard ID]]
 * [[Create Answer|POST Answer]]
+* [[Vote on an Answer]]
 * [[Mark Answer As Correct|PUT Answer]]
 * [[Delete Answer|DELETE Answer]]
 # Topic
