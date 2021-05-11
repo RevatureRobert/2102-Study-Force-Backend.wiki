@@ -1,6 +1,6 @@
 # **[GET]** /topics/{id}
 
-Get topic by id
+Get a flashcard topic by id
 
 ### *Authority Allowed*
 * USER
