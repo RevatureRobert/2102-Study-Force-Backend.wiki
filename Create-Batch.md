@@ -11,11 +11,11 @@ Creates a new batch.
 
 #### *Example Request Body:*
 ```json
-[
+{
     "name" : "2102 Java Enterprise",
     "instructors" : ["bob@revature.com", "coolcat221@revature.com"],
     "users" : ["flimflam@revature.net", "joe@gmail.com"]
-]
+}
 ```
 
 ### *Example Response:*
