@@ -33,5 +33,6 @@
 * [[Get By Stacktrace Id|Get All Solutions By Stacktrace ID]]
 * [[Post a Solution|Post a New Solution]]
 * [[Update a Solution|Update a Solution]]
+* [[Delete a Solution|Delete a Solution]]
 # Notifications
 * 
