@@ -8,8 +8,8 @@ Get All Flashcards By user id
 * SUPER_ADMIN
 
 ### *Example Requests:*
+* /flashcards/by-user/39
 * /flashcards/by-user/0
-* /flashcards/by-user/1
 
 ### *Example Response:*
 ```json
