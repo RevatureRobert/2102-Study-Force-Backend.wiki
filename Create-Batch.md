@@ -17,8 +17,3 @@ Creates a new batch.
     "users" : ["flimflam@revature.net", "joe@gmail.com"]
 }
 ```
-
-### *Example Response:*
-```json
-//todo
-```
