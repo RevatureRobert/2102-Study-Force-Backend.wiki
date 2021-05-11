@@ -9,6 +9,13 @@ Create a topic.
 ### *Example Requests:*
 * /topics
 
+#### *Example Request Body:*
+```json
+{
+  "topic": "string"
+}
+```
+
 ### *Example Response:*
 ```json
 {
