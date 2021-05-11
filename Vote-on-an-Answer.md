@@ -11,7 +11,7 @@ Allows user to downvote or upvote on a flashcard answer
 Value should be an integer, -1 for downvote and 1 for upvote.
 ```json
 {
-            "answerId": 1
+            "answerId": 1,
             "userId": 2,
             "value": -1
 }
