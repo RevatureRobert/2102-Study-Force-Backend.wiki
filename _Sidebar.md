@@ -26,7 +26,8 @@
 * [[Create a Flashcard|POST Flashcard]]
 * [[Get All Topics|Get Flashcard Topic]]
 * [[Get Topic By Id|GET Flashcard Topic By Id]]
-* [[Create Topic|GET Flashcard Topic By Id]]
+* [[Create Topic|POST Flashcard Topic]]
+* [[Delte Topic|DELETE Flashcard Topic]]
 # Stacktraces
 * 
 # Technology
