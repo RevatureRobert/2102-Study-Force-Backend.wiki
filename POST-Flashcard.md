@@ -1,8 +1,9 @@
 # **[POST]** /flashcards
 
-Create a topic.
+Create a Flashcard.
 
 ### *Authority Allowed*
+* USER
 * ADMIN
 * SUPER_ADMIN
 
@@ -10,6 +11,16 @@ Create a topic.
 * /flashcards
 
 #### *Example Request Body:*
+```json
+{
+  "userId": 0,
+  "topicId": 0,
+  "question": "string",
+  "difficulty": 0
+}
+```
+
+### *Example Response:*
 ```json
 {
   "flashcardId": 0,
@@ -34,13 +45,5 @@ Create a topic.
   "createdTime": "2021-05-11T21:37:40.621Z",
   "resolutionTime": "2021-05-11T21:37:40.621Z",
   "resolved": true
-}
-```
-
-### *Example Response:*
-```json
-{
-  "id": 0,
-  "topicName": "string"
 }
 ```
