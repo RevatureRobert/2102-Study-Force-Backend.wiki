@@ -23,10 +23,10 @@
 # Flashcards
 * [Get By ID|Get By ID]
 # Stacktraces
-* [DELETE stacktrace technology]]
-* [GET stacktrace technology]]
-* [POST stacktrace technology]]
-* [PUT stacktrace technology]]
+* [[DELETE stacktrace technology]]
+* [[GET stacktrace technology]]
+* [[POST stacktrace technology]]
+* [[PUT stacktrace technology]]
 * 
 # Solutions
 * [[Get By Stacktrace Id|Get All Solutions By Stacktrace ID]]
