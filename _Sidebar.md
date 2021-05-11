@@ -21,7 +21,7 @@
 * [[Deactivate|Deactivate Batch]]
 * [[Delete|Delete Batch]]
 # Flashcards
-* 
+* [Get By ID|Get By ID]
 # Stacktraces
 * [[DELETE] stacktrace technology]]
 * [[GET] stacktrace technology]]
