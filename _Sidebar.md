@@ -26,6 +26,6 @@
 * 
 * 
 # Solutions
-* [[Get By StacktraceId|Get All Solutions By Stacktrace ID]]
+* [[Get By Stacktrace Id|Get All Solutions By Stacktrace ID]]
 # Notifications
 * 
