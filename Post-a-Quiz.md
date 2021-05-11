@@ -9,15 +9,13 @@ Retrieves all users with pagination
 
 ### *Example Request Body:*
 ```json
-{
-    "content": [
-        {
-            "UserId": 1,
-            "QuizName": "Questions to practice Java"
-            "Flashcards": [{
-                                "flashcardId": 3,
-                           }{
-                                "flashcardId": 51,
-                           }
-        }
-    ],
+    {
+        "UserId": 1,
+        "QuizName": "Questions to practice Java"
+        "Flashcards": [{
+                            "flashcardId": 3,
+                       }{
+                            "flashcardId": 51,
+                       }
+                      ]
+     }
