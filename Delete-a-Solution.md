@@ -1,4 +1,4 @@
-# **[DELETE]** /stacktrace/solution/{stacktraceId}
+# **[DELETE]** /stacktrace/solution/{solutionId}
 
 Deletes a Solution
 
