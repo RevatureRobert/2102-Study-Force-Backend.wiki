@@ -6,8 +6,8 @@ Retrieves a subscription with the specified user id
 * SUPER_ADMIN
 
 ### Example Requests:
-* /subscriptions/flashcards/12
-* /subscriptions/flashcards/1
+* /subscriptions/flashcards?flashcard-id=2&user-id=1
+* /subscriptions/flashcards?flashcard-id=5&user-id=13
 
 ### Example Response Body:
 ```
