@@ -1,4 +1,4 @@
-Updates a notification
+Updates a notification with the specified id
 
 ### _Authority Allowed_:
 
@@ -6,7 +6,7 @@ None, Notifications are updated by the System
 
 ### _Example Requests_:
 
-* /notifications
+* /notifications/1
 
 ### _Example Request Body:_
 ```
@@ -21,6 +21,3 @@ None, Notifications are updated by the System
     "referenceId":2
 }
 ```
-### _Example Response Body_:
-
-No Response Body
