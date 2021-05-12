@@ -1,3 +1,14 @@
+Deletes a Subscription to a specific Flashcard
+
+### Authority Allowed:
+* USER
+* ADMIN
+* SUPER_ADMIN
+
+### Example Requests:
+* /subscriptions/flashcards
+* /subscriptions/flashcards
+
 ### _Example Request Body_
 ```
 {
