@@ -1,53 +1,42 @@
-Retrieves a page of  with the specified user id
+Retrieves a subscription with the specified user id
 
 ### Authority Allowed:
+
 * USER
 * ADMIN
 * SUPER_ADMIN
 
 ### Example Requests:
-* /notifications/12
-* /notifications/1
+* /subscriptions/12
+* /subscriptions/1
 
 ### Example Response Body:
 ```
 {
-    "content": [
-        {
-            "id": 6,
-            "message": "Hello",
-            "read": false,
-            "timeToLive": "2021-05-15T13:55:23.143+00:00",
-            "createdTime": "2021-05-12T13:55:23.213+00:00",
-            "featureArea": "FLASHCARD",
-            "userId": 1,
-            "referenceId": 2
-        }
-    ],
-    "pageable": {
-        "sort": {
-            "sorted": true,
-            "unsorted": false,
-            "empty": false
-        },
-        "offset": 0,
-        "pageSize": 10,
-        "pageNumber": 0,
-        "unpaged": false,
-        "paged": true
+    "id": 1,
+    "user": {
+        "userId": 1,
+        "email": "patrick@revature.net",
+        "name": "Patrick",
+        "authority": "ADMIN",
+        "registrationTime": "1970-01-01T13:44:47.000+00:00",
+        "lastLogin": "1970-01-01T13:44:47.000+00:00",
+        "enabled": true,
+        "active": true,
+        "authorities": [
+            {
+                "authority": "ADMIN"
+            }
+        ],
+        "subscribedFlashcard": true,
+        "subscribedStacktrace": true,
+        "username": "patrick@revature.net",
+        "accountNonLocked": true,
+        "accountNonExpired": true,
+        "credentialsNonExpired": true
     },
-    "totalPages": 1,
-    "totalElements": 1,
-    "last": true,
-    "size": 10,
-    "number": 0,
-    "sort": {
-        "sorted": true,
-        "unsorted": false,
-        "empty": false
-    },
-    "numberOfElements": 1,
-    "first": true,
-    "empty": false
+    "endpoint": "",
+    "key": "",
+    "auth": ""
 }
 ```
