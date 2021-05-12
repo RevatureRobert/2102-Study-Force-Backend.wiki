@@ -1,8 +1,8 @@
-Updates a notification
+Deletes a notification by specified id
 
 ### _Authority Allowed_:
 
-None, Notifications are updated by the System
+None, Notifications are deleted by the System
 
 ### _Example Requests_:
 
