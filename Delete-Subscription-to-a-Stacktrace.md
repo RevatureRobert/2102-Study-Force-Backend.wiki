@@ -1,10 +1,22 @@
+Deletes a Subscription to a specific Flashcard
+
+### _Authority Allowed:_
+* USER
+* ADMIN
+* SUPER_ADMIN
+
+### _Example Requests:_
+* /subscriptions/flashcards
+* /subscriptions/flashcards
+
+### _Example Request Body:_
 ```
 {
     "stacktraceId": 3,
     "userId": 1
 }
 ```
-
+### _Example Response Body:_
 ```
 {
     "stacktraceSubscriptionId": {
