@@ -1,4 +1,15 @@
+Retrieves a subscription with the specified user id
 
+### _Authority Allowed:_
+* USER
+* ADMIN
+* SUPER_ADMIN
+
+### _Example Requests:_
+* /subscriptions/stacktraces/12
+* /subscriptions/stacktraces/1
+
+### _Example Response Body:_
 ```
 {
     "stacktraceSubscriptionId": {
