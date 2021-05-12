@@ -65,7 +65,7 @@
 * [[Post a Notification]]
 * [[Update a Notification]]
 * [[Delete a Notification By Id]]
-* [[Delete a Notification By Id]]
+* [[Delete a Notification By User Id]]
 # Subscriptions
 * [[Get Subscription By User Id]]
 * [[Post Subscription]]
