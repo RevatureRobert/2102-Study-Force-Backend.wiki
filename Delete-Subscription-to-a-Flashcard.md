@@ -1,4 +1,12 @@
-### Example Response Body
+### _Example Request Body_
+```
+{
+    "flashcardId": 2,
+    "userId": 1
+}
+```
+
+### _Example Response Body_
 ```
 {
     "flashcardSubscriptionId": {
