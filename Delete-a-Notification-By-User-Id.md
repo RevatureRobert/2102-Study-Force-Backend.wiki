@@ -1,8 +1,8 @@
-Deletes a notification by specified id
+Deletes a notification by specified user id
 
 ### _Authority Allowed_:
 
-None, Notifications are deleted by the System
+* USER
 
 ### _Example Requests_:
 
