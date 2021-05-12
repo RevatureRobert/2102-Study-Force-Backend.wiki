@@ -7,5 +7,7 @@ Posts a subscription to a flashcard
 * SUPER_ADMIN
 
 ### _Example Requests:_
-* /subscriptions/flashcards?flashcard-id=2&user-id=1
-* /subscriptions/flashcards?flashcard-id=4&user-id=23
+* /subscriptions/flashcards
+* /subscriptions/flashcards
+
+### Example Request Body:
