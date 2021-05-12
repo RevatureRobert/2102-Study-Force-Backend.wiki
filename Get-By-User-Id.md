@@ -1,16 +1,16 @@
 Retrieves a subscription with the specified user id
 
-### Authority Allowed:
+### _Authority Allowed:_
 
 * USER
 * ADMIN
 * SUPER_ADMIN
 
-### Example Requests:
+### _Example Requests:_
 * /subscriptions/12
 * /subscriptions/1
 
-### Example Response Body:
+### _Example Response Body:_
 ```
 {
     "id": 1,
