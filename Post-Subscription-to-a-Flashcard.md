@@ -1,11 +1,11 @@
-Posts a subscription
+Posts a subscription to a flashcard
 
-### Authority Allowed:
+### _Authority Allowed:_
 
 * USER
 * ADMIN
 * SUPER_ADMIN
 
-### Example Requests:
+### _Example Requests:_
 * /subscriptions/flashcards?flashcard-id=2&user-id=1
 * /subscriptions/flashcards?flashcard-id=4&user-id=23
