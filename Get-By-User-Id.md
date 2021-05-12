@@ -10,6 +10,7 @@ Retrieves a page of notifications with the specified user id
 * /notifications/1
 
 ### Example Response Body:
+```
 {
     "content": [
         {
@@ -48,3 +49,4 @@ Retrieves a page of notifications with the specified user id
     "first": true,
     "empty": false
 }
+```
