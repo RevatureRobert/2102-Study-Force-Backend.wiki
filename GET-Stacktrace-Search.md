@@ -1,4 +1,4 @@
-# **[GET]** /stacktrace
+# **[GET]** /stacktrace/search
 
 Retrieves Stacktraces matching the title or technologyId 
 
@@ -16,7 +16,7 @@ Retrieves Stacktraces matching the title or technologyId
 | TechnologyId| The technology to restrict search results to | [5 \| 10 \| 20] Defaults to -1 (match all technologies) if none provided |
 
 ### *Example Requests:*
-* /stacktrace/solution/?page=0&pageSize=5&title=stack&technologyId=7
+* /stacktrace/search/?page=0&pageSize=5&title=stack&technologyId=7
 
 ### *Example Response Body:*
 ```json
