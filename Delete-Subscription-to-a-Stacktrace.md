@@ -6,8 +6,8 @@ Deletes a Subscription to a specific Flashcard
 * SUPER_ADMIN
 
 ### _Example Requests:_
-* /subscriptions/flashcards
-* /subscriptions/flashcards
+* /subscriptions/stacktraces
+* /subscriptions/stacktraces
 
 ### _Example Request Body:_
 ```
