@@ -71,9 +71,9 @@
 * [[Delete a Notification By Id]]
 * [[Delete a Notification By User Id]]
 # Subscriptions
-* [[Get Subscription By User Id]]
+* [[Get By User Id]]
 * [[Post Subscription]]
-* [[Delete Subscription By User Id]]
+* [[Delete By User Id]]
 * [[Get Subscription to a Flashcard]]
 * [[Post Subscription to a Flashcard]]
 * [[Delete Subscription to a Flashcard]]
