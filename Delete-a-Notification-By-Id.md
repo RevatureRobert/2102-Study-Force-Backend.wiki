@@ -10,7 +10,3 @@ Notifications can also be deleted by the system.
 ### Example Requests:
 * /notifications/12
 * /notifications/1
-
-### Example Response Body:
-
-No Response Body
