@@ -60,4 +60,18 @@
 * [[Delete a Solution|Delete a Solution]]
 * [[Update Total Votes|Update Solution Total Vote]]
 # Notifications
-* 
+* [[Get By User Id]]
+* [[Post a Notification]]
+* [[Update a Notification]]
+* [[Delete a Notification By Id]]
+* [[Delete a Notification By Id]]
+# Subscriptions
+* [[Get Subscription By User Id]]
+* [[Post Subscription]]
+* [[Delete Subscription By User Id]]
+* [[Get Subscription to a Flashcard]]
+* [[Post Subscription to a Flashcard]]
+* [[Delete Subscription to a Flashcard]]
+* [[Get Subscription to a Stacktrace]]
+* [[Post Subscription to a Stacktrace]]
+* [[Delete Subscription to a Stacktrace]]
