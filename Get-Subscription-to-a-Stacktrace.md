@@ -6,8 +6,8 @@ Retrieves a subscription with the specified user id
 * SUPER_ADMIN
 
 ### _Example Requests:_
-* /subscriptions/stacktraces/12
-* /subscriptions/stacktraces/1
+* /subscriptions/stacktraces?stacktrace-id=3&user-id=1
+* /subscriptions/stacktraces?stacktrace-id=15&user-id=23
 
 ### _Example Response Body:_
 ```
