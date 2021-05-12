@@ -6,12 +6,12 @@ None, Notifications are updated by the System
 
 ### _Example Requests_:
 
-* /notifications/1
+* /notifications/6
 
 ### _Example Request Body:_
 ```
 {
-    "id": 0,
+    "id": 6,
     "message": "Hello World!",
     "read": "false",
     "timeToLive": "2021-05-15T13:55:23.143+00:00",
