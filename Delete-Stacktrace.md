@@ -8,7 +8,7 @@ Deletes the given Stacktrace
 * SUPER_ADMIN
 
 ### *Example Requests:*
-* /stacktrace{stacktraceId}
+* /stacktrace/{stacktraceId}
 
 ### *Example Response Body:*
 ```json
