@@ -1,14 +1,14 @@
 Retrieves a page of notifications with the specified user id
 
-### Authority Allowed:
+### _Authority Allowed_
 * USER
 * ADMIN
 * SUPER_ADMIN
 
-### Example Requests:
+### _Example Requests_:
 * /notifications
 * /notifications
 
-### Example Response Body:
+### _Example Response Body_:
 
 No Response Body
