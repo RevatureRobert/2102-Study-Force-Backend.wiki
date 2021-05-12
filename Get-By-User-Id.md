@@ -20,7 +20,8 @@ Retrieves a page of  with the specified user id
             "timeToLive": "2021-05-15T13:55:23.143+00:00",
             "createdTime": "2021-05-12T13:55:23.213+00:00",
             "featureArea": "FLASHCARD",
-            "userId": 1
+            "userId": 1,
+            "referenceId": 2
         }
     ],
     "pageable": {
