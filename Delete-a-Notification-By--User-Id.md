@@ -1,4 +1,4 @@
-Retrieves a page of notifications with the specified user id
+Deletes all notifications with the specified user id
 
 ### Authority Allowed:
 * USER
@@ -8,5 +8,5 @@ Retrieves a page of notifications with the specified user id
 Notifications can also be deleted by the system.
 
 ### Example Requests:
-* /notifications/12
-* /notifications/1
+* /notifications/users/12
+* /notifications/users/1
