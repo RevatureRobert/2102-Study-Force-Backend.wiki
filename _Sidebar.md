@@ -49,6 +49,10 @@
 # Stacktraces
 * [[Get All|GET  stacktrace]]
 * [[Get By Stacktrace Id|Get Stacktrace]]
+* [[Search Stacktraces|GET Stacktrace Search]]
+* [[Post new Stacktrace|POST Stacktrace]]
+* [[Delete Stacktrace|DELETE Stacktrace]]
+* [[Update Chosen Solution|Get Stacktrace Solution]]
 # Technology
 * [[Get All|GET  stacktrace technology]]
 * [[Create|POST  stacktrace technology]]
