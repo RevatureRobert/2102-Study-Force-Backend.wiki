@@ -47,7 +47,7 @@
 * [[Update a Quiz]]
 * [[Delete a Quiz]]
 # Stacktraces
-* 
+* [[Get All|GET  stacktrace]]
 # Technology
 * [[Get All|GET  stacktrace technology]]
 * [[Create|POST  stacktrace technology]]
