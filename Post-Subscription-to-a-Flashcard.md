@@ -10,4 +10,11 @@ Posts a subscription to a flashcard
 * /subscriptions/flashcards
 * /subscriptions/flashcards
 
-### Example Request Body:
+### _Example Request Body:_
+
+```
+{
+    "flashcardId": 3,
+    "userId": 23
+}
+```
