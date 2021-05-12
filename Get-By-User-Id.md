@@ -1,4 +1,4 @@
-Retrieves a page of notifications with the specified user id
+Retrieves a page of  with the specified user id
 
 ### Authority Allowed:
 * USER
